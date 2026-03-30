@@ -1,7 +1,7 @@
-# MarketMaster - Supermarket Management System
+# MarketManager - Supermarket Management System
 
 ## 📌 Project Overview
-**MarketMaster** is a robust, console-based Java application designed to digitize the daily operations of a supermarket. It addresses common challenges such as manual inventory tracking errors, slow billing processes, and lack of sales data visibility.
+**MarketManager** is a robust, console-based Java application designed to digitize the daily operations of a supermarket. It addresses common challenges such as manual inventory tracking errors, slow billing processes, and lack of sales data visibility.
 
 The project implements **Object-Oriented Programming (OOP)** principles and follows a modular **MVC (Model-View-Controller)** inspired architecture to ensure scalability and code maintainability.
 
